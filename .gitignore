@@ -1,0 +1,10 @@
+node_modules/
+data/
+*.txt
+.claude/
+# Secrets - never commit. Tracking this file published the database
+# password, JWT secret and API keys to a public repo, and Google auto-revoked
+# the leaked Gemini key. Use .env.example to carry config between machines.
+.env
+.env.*
+!.env.example
